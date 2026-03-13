@@ -11,7 +11,9 @@ Robot Framework: Uma ferramenta genérica que utiliza Keyword-Driven Testing. Ge
 Por que Pytest? Foi escolhido o Pytest por ser o padrão de excelência em Python. Ele utiliza a Introspecção de AST para fornecer relatórios de erro cirúrgicos sem precisar de APIs proprietárias. Além disso, seu sistema de Fixtures permite gerenciar o ciclo de vida dos testes de forma modular e eficiente.
 
 Resultados:
+
 ================================================= test session starts =================================================
+
 platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
 rootdir: C:\Users\35191
 plugins: anyio-4.12.1
