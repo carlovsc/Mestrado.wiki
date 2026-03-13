@@ -12,14 +12,14 @@ Por que Pytest? Foi escolhido o Pytest por ser o padrão de excelência em Pytho
 
 Resultados:
 
-================================================= test session starts =================================================
+======================= test session starts =============================
 
 platform win32 -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
 rootdir: C:\Users\35191
 plugins: anyio-4.12.1
 collected 8 items
 
-test_operacoes.py ........                                                                                       [100%]
+test_operacoes.py ........                                      [100%]
 
-================================================== 8 passed in 0.11s ==================================================
+======================== 8 passed in 0.11s ===============================
 
